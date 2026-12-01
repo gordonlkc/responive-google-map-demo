@@ -4,7 +4,7 @@
   "description": "",
   "main": "build.js",
   "dependencies": {
-    "html-minifier": "^4.0.0"
+    "html-minifier": "^5.0.1"
   },
   "devDependencies": {},
   "scripts": {
